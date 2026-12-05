@@ -1,0 +1,10 @@
+/web/node_modules/
+/web/dist/
+/web/.npm-cache/
+/server/target/
+/server/data/
+/server/uploads/
+*.log
+.env.local
+/.audit
+/prototype
